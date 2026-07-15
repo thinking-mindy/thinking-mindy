@@ -9,10 +9,20 @@
 [![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
 [![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 [![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)](https://tauri.app/)
+[![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactnative.dev/)
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=rust,cpp,nextjs,tauri,ts,react,nodejs,python,linux,postgres" />
+<a href="https://www.rust-lang.org/"><img src="https://skillicons.dev/icons?i=rust" alt="Rust" /></a>
+<a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" alt="C++" /></a>
+<a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" /></a>
+<a href="https://tauri.app/"><img src="https://skillicons.dev/icons?i=tauri" alt="Tauri" /></a>
+<a href="https://reactnative.dev/"><img src="https://skillicons.dev/icons?i=react" alt="React Native" /></a>
+<a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" /></a>
+<a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" /></a>
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" alt="Python" /></a>
+<a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" alt="Linux" /></a>
+<a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" /></a>
 
 <br/><br/>
 
@@ -35,10 +45,11 @@ Building innovative solutions under [Thinking Minds](https://thinkingminds.co.zw
 
 | Priority | Technology | What I build with it |
 |:--------:|:-----------|:---------------------|
-| **1** | **Rust** | Native performance, security tooling, desktop backends |
-| **2** | **C++** | Systems-level work, performance-critical paths |
-| **3** | **Next.js** | Cloud ERP, school portals, and modern web platforms |
-| **4** | **Tauri** | Cross-platform desktop apps (Windows · Linux · macOS) |
+| **1** | <img src="https://skillicons.dev/icons?i=rust" height="28" alt="Rust" /> **Rust** | Native performance, security tooling, desktop backends |
+| **2** | <img src="https://skillicons.dev/icons?i=cpp" height="28" alt="C++" /> **C++** | Systems-level work, performance-critical paths |
+| **3** | <img src="https://skillicons.dev/icons?i=nextjs" height="28" alt="Next.js" /> **Next.js** | Cloud ERP, school portals, and modern web platforms |
+| **4** | <img src="https://skillicons.dev/icons?i=tauri" height="28" alt="Tauri" /> **Tauri** | Cross-platform desktop apps (Windows · Linux · macOS) |
+| **5** | <img src="https://skillicons.dev/icons?i=react" height="28" alt="React Native" /> **React Native** | Mobile apps — ERP Mobile, School Portal (Android · iOS) |
 
 ---
 
