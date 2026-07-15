@@ -1,3 +1,136 @@
+<!-- ===== FEATURED PROFILE (added on top — original content preserved below) ===== -->
+
+<div align="center">
+
+# Talent Chikamhi
+### Software Developer · Security Engineer · Builder at [Thinking Minds](https://thinkingminds.co.zw)
+
+[![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)](https://tauri.app/)
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=rust,cpp,nextjs,tauri,ts,react,nodejs,python,linux,postgres" />
+
+<br/><br/>
+
+**Crafting high-performance desktop software, cloud platforms, and security tooling.**  
+Building innovative solutions under [Thinking Minds](https://thinkingminds.co.zw) — ERP, school systems, pen-testing utilities, and open source.
+
+<br/>
+
+📧 [thinkingmindszw@gmail.com](mailto:thinkingmindszw@gmail.com) &nbsp;·&nbsp;
+📞 [+263 771 657 582](tel:+263771657582) &nbsp;·&nbsp;
+🌐 [thinkingminds.co.zw](https://www.thinkingminds.co.zw) &nbsp;·&nbsp;
+📦 [Downloads](https://www.thinkingminds.co.zw/downloads) &nbsp;·&nbsp;
+💬 [WhatsApp](https://chat.whatsapp.com/LjJRPJFzOaZDWQATWBX2ba)
+
+</div>
+
+---
+
+## Core Stack
+
+| Priority | Technology | What I build with it |
+|:--------:|:-----------|:---------------------|
+| **1** | **Rust** | Native performance, security tooling, desktop backends |
+| **2** | **C++** | Systems-level work, performance-critical paths |
+| **3** | **Next.js** | Cloud ERP, school portals, and modern web platforms |
+| **4** | **Tauri** | Cross-platform desktop apps (Windows · Linux · macOS) |
+
+---
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Thinking Minds ERP `v5.0.0`
+**Cloud + Desktop + Mobile** ERP for vendors, shop keepers, and companies.
+
+- POS, inventory, finance & reporting
+- Offline-ready desktop client (Tauri)
+- Mobile ops, reports & approvals
+
+| Platform | Build |
+|:---------|:------|
+| Desktop | Windows · MSI · Linux (deb/rpm) · macOS |
+| Mobile | Android · iOS |
+| Web | [Cloud ERP](https://www.thinkingminds.co.zw) |
+
+[⬇ Download](https://www.thinkingminds.co.zw/downloads) · [ERP Web](https://www.thinkingminds.co.zw) · School Portal
+
+</td>
+<td width="50%" valign="top">
+
+### Fulgul Security Toolkit `v1.0.3`
+Security testing & hardening utilities for technical teams and security ops.
+
+- Pen-testing & hardening workflows
+- Built for security engineers
+- Cross-platform native builds
+
+| Platform | Build |
+|:---------|:------|
+| Windows | Desktop installer |
+| Linux | deb |
+| macOS | Intel · Apple Silicon |
+
+[⬇ Download](https://www.thinkingminds.co.zw/downloads) · Open Source · Pen-Testing
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="https://www.thinkingminds.co.zw/downloads"><img src="https://img.shields.io/badge/Downloads-Get%20all%20builds-0A66C2?style=for-the-badge&logo=github&logoColor=white" alt="Downloads" /></a>
+  &nbsp;
+  <a href="https://chat.whatsapp.com/LjJRPJFzOaZDWQATWBX2ba"><img src="https://img.shields.io/badge/WhatsApp-Join%20Thinking%20Minds-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+</p>
+
+### Also shipping
+- **School Management System** — learning & administration platform (Web + Mobile)
+- **Software Downloads** — desktop, mobile & web builds → [www.thinkingminds.co.zw/downloads](https://www.thinkingminds.co.zw/downloads)
+- **WhatsApp Community** — join Thinking Minds → [chat.whatsapp.com/…](https://chat.whatsapp.com/LjJRPJFzOaZDWQATWBX2ba)
+
+---
+
+## Thinking Minds
+
+> Building innovative software solutions and fostering a community of thinkers, creators, and innovators.
+
+| | |
+|:--|:--|
+| **Products** | ERP Web · School Portal · Downloads · Open Source · Developer Tools |
+| **Services** | Software Development · Pen-Testing · AI Solutions · Health Tools |
+| **Community** | Courses · Marketplace · Veela Chatbot · [Join Us](https://thinkingminds.co.zw) |
+
+[Products](https://thinkingminds.co.zw) · [Pricing](https://thinkingminds.co.zw) · [Open Source](https://thinkingminds.co.zw) · [About](https://thinkingminds.co.zw/about)
+
+---
+
+<div align="center">
+
+### Get in touch
+
+| | |
+|:--|:--|
+| Email | [thinkingmindszw@gmail.com](mailto:thinkingmindszw@gmail.com) |
+| Phone | [+263 771 657 582](tel:+263771657582) |
+| Personal | [jtchikamhi@gmail.com](mailto:jtchikamhi@gmail.com) |
+| Web | [thinkingminds.co.zw](https://www.thinkingminds.co.zw) |
+| Downloads | [www.thinkingminds.co.zw/downloads](https://www.thinkingminds.co.zw/downloads) |
+| WhatsApp | [Join Thinking Minds](https://chat.whatsapp.com/LjJRPJFzOaZDWQATWBX2ba) |
+
+</div>
+
+---
+
+<!-- ===== ORIGINAL PROFILE (unchanged) ===== -->
+
 # Hi 👋, I'm Talent Chikamhi
 
 ### Software Developer and Pen-tester
@@ -41,4 +174,3 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=thinking-mindy&show_icons=true&locale=en" alt="thinking-mindy" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=thinking-mindy&" alt="thinking-mindy" /></p>
-
