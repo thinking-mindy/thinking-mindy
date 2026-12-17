@@ -3,10 +3,11 @@
 # Talent Chikamhi
 
 **Software Developer · Security Engineer · Pen-tester**  
-Builder at [Thinking Minds](https://www.thinkingminds.co.zw)
+Builder at [Thinking Minds SC](https://www.thinkingminds.co.zw)
 
 <br/>
 
+[![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)](https://www.thinkingminds.co.zw/pen-testing/learn)
 [![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
 [![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
 [![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
@@ -16,9 +17,35 @@ Builder at [Thinking Minds](https://www.thinkingminds.co.zw)
 <br/>
 
 Crafting high-performance desktop software, cloud platforms, and security tooling.  
-Building innovative solutions under **Thinking Minds** — ERP, school systems, pen-testing utilities, and open source.
+**Thinking Minds SC** is a company and a scheme. We ship commercial software — and we invest the same craft into accessibility, rural education, and free tools communities can actually run.
 
-<br/>
+</div>
+
+```bash
+talent@kali:~$ whoami
+Talent Chikamhi
+
+talent@kali:~$ cat profile.txt
+org        Thinking Minds SC
+role       Software Developer · Security Engineer · Pen-tester
+stack      Rust · C++ · Tauri · Next.js · React Native · Kali Linux
+focus      systems programming · offensive security · reverse engineering
+shipping   ERP · School · Fleet · MindSpy · Seeing Minds · Fulgul : The Spark
+mail       jtchikamhi@gmail.com
+web        https://www.thinkingminds.co.zw
+
+talent@kali:~$ # profile fingerprint — scoped tests and authorized labs only
+SERVICE                 STATE   NOTES
+erp                     open    desktop · web · mobile · from $5/mo
+school                  open    primary to tertiary · from $49/mo
+fleet                   open    fleet ops · $199/mo
+mindspy                 open    family safety · consent-based
+seeing-minds            open    assistive walking · free
+fulgul                  open    blue team · red team · shell
+ethical-pen-testing     open    Kali Linux · authorized labs only
+```
+
+<div align="center">
 
 [📧 thinkingmindszw@gmail.com](mailto:thinkingmindszw@gmail.com)
 &nbsp;·&nbsp;
@@ -30,22 +57,28 @@ Building innovative solutions under **Thinking Minds** — ERP, school systems, 
 &nbsp;·&nbsp;
 [💬 WhatsApp](https://chat.whatsapp.com/LjJRPJFzOaZDWQATWBX2ba)
 
+<br/>
+
+[![Downloads](https://img.shields.io/badge/Downloads-Get%20all%20builds-0A66C2?style=for-the-badge&logo=github&logoColor=white)](https://www.thinkingminds.co.zw/downloads)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Join%20Thinking%20Minds-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://chat.whatsapp.com/LjJRPJFzOaZDWQATWBX2ba)
+[![Fulgul](https://img.shields.io/badge/Fulgul-The%20Spark%20%C2%B7%20v1.0.3-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thinking-mindy/fulgul)
+
 </div>
 
 ---
 
 ## About
 
-- 🔭 Currently working on **Thinking Minds ERP** and **Fulgul**
-- 🌱 Currently learning **Rust**
+- 🔭 Currently shipping **Thinking Minds ERP**, **School**, **Fleet**, **MindSpy**, **Seeing Minds**, and **Fulgul : The Spark**
+- 🌱 Building with **Rust** — Seeing Minds, desktop backends, and security tooling
 - 👯 Looking to collaborate on **open source projects**
 - 🤝 Looking for help with **contributing to the open source community**
-- 💬 Ask me about **Rust · TypeScript · Network Security · Thinking Minds ERP · Fulgul**
+- 💬 Ask me about **Rust · C++ · Kali Linux · offensive security · reverse engineering · Thinking Minds ERP · Fulgul**
 - 📫 Reach me at **[jtchikamhi@gmail.com](mailto:jtchikamhi@gmail.com)** · **[thinkingmindszw@gmail.com](mailto:thinkingmindszw@gmail.com)**
 - ⚡ Fun fact: **I refuse to be what you call normal.**
-- 👨‍💻 Projects → [thinkingminds.co.zw/myself/projects](https://thinkingminds.co.zw/about)
-- 📝 Articles → [thinkingminds.co.zw/community](https://thinkingminds.co.zw/community)
-- 📄 Resume → [thinkingminds.co.zw/myself/resume](https://thinkingminds.co.zw/resume)
+- 👨‍💻 Products → [thinkingminds.co.zw](https://www.thinkingminds.co.zw)
+- 📝 Articles → [thinkingminds.co.zw/community](https://www.thinkingminds.co.zw/community)
+- 📄 About → [thinkingminds.co.zw/about](https://www.thinkingminds.co.zw/about)
 
 ---
 
@@ -58,6 +91,7 @@ Building innovative solutions under **Thinking Minds** — ERP, school systems, 
 | **3** | <img src="https://skillicons.dev/icons?i=nextjs" height="28" alt="Next.js"/>&nbsp; **Next.js** | Cloud ERP, school portals, and modern web platforms |
 | **4** | <img src="https://skillicons.dev/icons?i=tauri" height="28" alt="Tauri"/>&nbsp; **Tauri** | Cross-platform desktop apps (Windows · Linux · macOS) |
 | **5** | <img src="https://skillicons.dev/icons?i=react" height="28" alt="React Native"/>&nbsp; **React Native** | Mobile apps — ERP Mobile, School Portal (Android · iOS) |
+| **6** | <img src="https://skillicons.dev/icons?i=kali" height="28" alt="Kali Linux"/>&nbsp; **Kali Linux** | Ethical pen-testing labs — recon, scanning, web apps, wireless, reporting |
 
 ---
 
@@ -69,74 +103,155 @@ Building innovative solutions under **Thinking Minds** — ERP, school systems, 
 
 ### Thinking Minds ERP `v5.0.0`
 
-**Cloud · Desktop · Mobile** ERP for vendors, shop keepers, and companies.
+**Flagship** · from $5/mo · [erp.thinkingminds.co.zw](https://erp.thinkingminds.co.zw)
 
-- POS, inventory, finance & reporting
-- Offline-ready desktop client (Tauri)
-- Mobile ops, reports & approvals
+One licence across desktop, web, and mobile. POS, stock, procurement, finance, HR, payroll, CRM, projects, and reporting — multi-currency with audit-friendly trails.
 
-| Platform | Builds |
-|:---|:---|
-| **Desktop** | Windows · MSI · Linux (deb / rpm) · macOS |
-| **Mobile** | Android · iOS |
-| **Web** | [Cloud ERP](https://www.thinkingminds.co.zw) |
+- Desktop (Tauri) · Web · Mobile
+- Windows · Linux (deb / rpm / AppImage) · macOS
+- Android · iOS
 
 <br/>
 
-[⬇ Download](https://www.thinkingminds.co.zw/downloads) · [ERP Web](https://www.thinkingminds.co.zw) · School Portal
+[ERP Web](https://erp.thinkingminds.co.zw) · [Download](https://www.thinkingminds.co.zw/downloads) · [Pricing](https://www.thinkingminds.co.zw/pricing)
 
 </td>
 <td width="50%" valign="top">
 
-### Fulgul Security Toolkit `v1.0.3`
+### Fulgul : The Spark `v1.0.3`
 
-Security testing & hardening utilities for technical teams and security ops.
+**Security ops** · free & open source · authorized use only
 
-- Pen-testing & hardening workflows
-- Built for security engineers
-- Cross-platform native builds
+Free cross-platform desktop security platform: Blue Team defense, Red Team labs, and a real shell.
 
-| Platform | Builds |
-|:---|:---|
-| **Windows** | Desktop installer |
-| **Linux** | deb |
-| **macOS** | Intel · Apple Silicon |
+- Windows · Linux (deb) · macOS (Intel · Apple Silicon)
+- Source and releases on GitHub
+- Use only on systems you own or have written permission to assess
 
 <br/>
 
-[⬇ Download](https://www.thinkingminds.co.zw/downloads) · Open Source · Pen-Testing
+[GitHub](https://github.com/thinking-mindy/fulgul) · [Download](https://www.thinkingminds.co.zw/downloads) · [Pen-testing](https://www.thinkingminds.co.zw/pen-testing)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Thinking Minds School `v5.0.0`
+
+**Live demo** · from $49/mo · primary to tertiary
+
+Admissions, students, attendance, fees, exams, library, hostel, transport, and HR. Desktop-first, with web portals.
+
+- Desktop · Web portals · Mobile
+- Windows · Linux (deb) · macOS (Intel · Apple Silicon)
+- Demo at [theschool.thinkingminds.co.zw](https://theschool.thinkingminds.co.zw)
+
+<br/>
+
+[School](https://www.thinkingminds.co.zw/school) · [Live demo](https://theschool.thinkingminds.co.zw) · [Download](https://www.thinkingminds.co.zw/downloads)
+
+</td>
+<td width="50%" valign="top">
+
+### Thinking Minds Fleet
+
+**Fleet ops** · $199/mo · encrypted local storage
+
+Trucks, drivers, trips, GPS and telematics, fuel, maintenance, workshop, cargo, documents, and incidents.
+
+- Desktop fleet operations
+- GPS and telematics · fuel · workshop
+- Windows · Linux · macOS
+
+<br/>
+
+[Fleet](https://www.thinkingminds.co.zw/fleet) · [Pricing](https://www.thinkingminds.co.zw/pricing) · [Downloads](https://www.thinkingminds.co.zw/downloads)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### MindSpy
+
+**Family safety** · custom quote · consent-based
+
+FamilyGuard on linked child phones: location, check-ins, SOS, and activity. Only with the child's knowledge and consent.
+
+- Location · check-ins · SOS · activity
+- Linked devices the family has agreed to link
+- Custom quote
+
+<br/>
+
+[MindSpy](https://www.thinkingminds.co.zw/mindspy) · [Pricing](https://www.thinkingminds.co.zw/pricing)
+
+</td>
+<td width="50%" valign="top">
+
+### Seeing Minds `v0.1.0`
+
+**Assistive walking** · free · featured community project
+
+Camera-aware walking guide with obstacle detection and spoken coaching in English and chiShona. Built in Rust for Raspberry Pi, Android, Windows, and Linux.
+
+- Obstacle detection · spoken guidance
+- English · chiShona
+- Android · Windows · Linux · Raspberry Pi
+
+<br/>
+
+[Seeing Minds](https://www.thinkingminds.co.zw/seeing-minds) · [Download](https://www.thinkingminds.co.zw/downloads)
 
 </td>
 </tr>
 </table>
 
-<br/>
-
-<div align="center">
-
-[![Downloads](https://img.shields.io/badge/Downloads-Get%20all%20builds-0A66C2?style=for-the-badge&logo=github&logoColor=white)](https://www.thinkingminds.co.zw/downloads)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Join%20Thinking%20Minds-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://chat.whatsapp.com/LjJRPJFzOaZDWQATWBX2ba)
-
-</div>
-
 ### Also shipping
 
-- **School Management System** — learning & administration platform (Web + Mobile)
-- **Software Downloads** — desktop, mobile & web builds → [www.thinkingminds.co.zw/downloads](https://www.thinkingminds.co.zw/downloads)
+- **Software Downloads** — desktop, mobile, and web builds → [www.thinkingminds.co.zw/downloads](https://www.thinkingminds.co.zw/downloads)
+- **Courses** — computer foundations, stack school, and ethical pen-testing → [www.thinkingminds.co.zw/courses](https://www.thinkingminds.co.zw/courses)
+- **Open source** — [Fulgul : The Spark](https://github.com/thinking-mindy/fulgul) and the [Seeing Minds](https://www.thinkingminds.co.zw/seeing-minds) community project
 - **WhatsApp Community** — join Thinking Minds → [chat.whatsapp.com/LjJRPJFzOaZDWQATWBX2ba](https://chat.whatsapp.com/LjJRPJFzOaZDWQATWBX2ba)
+
+---
+
+## Learn security & software the humane way
+
+Guided lessons for a first keyboard or the next pull request. Ethical pen-testing stays on Kali Linux, in authorized labs only.
+
+| Course | Track | What you cover |
+|:---|:---|:---|
+| [**Computer foundations**](https://www.thinkingminds.co.zw/computers/learn) | Beginner | Zero assumed background — hardware, files, browsers, Wi-Fi, a first terminal, and digital hygiene |
+| [**Stack school**](https://www.thinkingminds.co.zw/developers/learn) | Contributor path | TypeScript · Rust · Tauri · MUI · RN — web, mobile, and desktop |
+| [**Ethical pen-testing**](https://www.thinkingminds.co.zw/pen-testing/learn) | Kali Linux · authorized labs only | Recon, scanning, web apps, wireless, and reporting. Permission first |
+
+---
+
+## Services & Solutions
+
+| Service | Scope |
+|:---|:---|
+| [**Software Development**](https://www.thinkingminds.co.zw/services) | Desktop (Tauri & Electron), Mobile (iOS & Android), Web (dashboards & APIs), and Embedded |
+| [**Penetration Testing**](https://www.thinkingminds.co.zw/pen-testing) | Scoped testing for infra & network, apps & APIs, evidence-led fixes. Written authorization before any work |
+| [**Open Source**](https://www.thinkingminds.co.zw/open-source) | Projects, tooling, friendly contribution paths |
+| [**AI Enablement**](https://www.thinkingminds.co.zw/services) | Assistants, RAG & search, workflow automation grounded in your data |
+| [**Website Development**](https://www.thinkingminds.co.zw/pricing) | Small websites ($49 – $89, 1–4 pages) · Standard business ($149 – $300, 5–10 pages) · Premium / e-commerce (US$500+) |
 
 ---
 
 ## Thinking Minds
 
-> Building innovative software solutions and fostering a community of thinkers, creators, and innovators.
+> Thinking Minds SC is a company and a scheme. We ship commercial software — and we invest the same craft into accessibility, rural education, and free tools communities can actually run.
 
 | Area | Details |
 |:---|:---|
-| **Products** | ERP Web · School Portal · Downloads · Open Source · Developer Tools |
-| **Services** | Software Development · Pen-Testing · AI Solutions · Health Tools · Veela Chatbot · Marketplace |
-| **Community** | Courses · About Us · Join Us · Community · Terms of Service · Privacy Policy |
-| **Links** | [Products](https://www.thinkingminds.co.zw) · [Pricing](https://www.thinkingminds.co.zw) · [Open Source](https://www.thinkingminds.co.zw) · [About](https://www.thinkingminds.co.zw/about) · [Downloads](https://www.thinkingminds.co.zw/downloads) |
+| **Products** | [ERP](https://erp.thinkingminds.co.zw) · [School](https://www.thinkingminds.co.zw/school) · [Fleet](https://www.thinkingminds.co.zw/fleet) · [MindSpy](https://www.thinkingminds.co.zw/mindspy) · [Seeing Minds](https://www.thinkingminds.co.zw/seeing-minds) · [Fulgul](https://github.com/thinking-mindy/fulgul) |
+| **Services** | Software Development · Penetration Testing · Open Source · AI Enablement · Website Development |
+| **Learning** | [Computer foundations](https://www.thinkingminds.co.zw/computers/learn) · [Stack school](https://www.thinkingminds.co.zw/developers/learn) · [Ethical pen-testing](https://www.thinkingminds.co.zw/pen-testing/learn) |
+| **Community** | [Courses](https://www.thinkingminds.co.zw/courses) · [About](https://www.thinkingminds.co.zw/about) · [Join](https://www.thinkingminds.co.zw/join) · [Community](https://www.thinkingminds.co.zw/community) · [Terms](https://www.thinkingminds.co.zw/terms) · [Privacy](https://www.thinkingminds.co.zw/privacy) |
+| **Contact** | [thinkingmindszw@gmail.com](mailto:thinkingmindszw@gmail.com) · [+263 771 657 582](tel:+263771657582) · [thinkingminds.co.zw](https://www.thinkingminds.co.zw) · [Downloads](https://www.thinkingminds.co.zw/downloads) · [WhatsApp](https://chat.whatsapp.com/LjJRPJFzOaZDWQATWBX2ba) |
 
 ---
 
@@ -155,6 +270,7 @@ Security testing & hardening utilities for technical teams and security ops.
 <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/></a>
 <a href="https://ionicframework.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" alt="ionic" width="40" height="40"/></a>
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/></a>
+<a href="https://www.kali.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=kali" alt="kali linux" width="40" height="40"/></a>
 <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/></a>
 <a href="https://mui.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" alt="materialize" width="40" height="40"/></a>
 <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/></a>
@@ -222,6 +338,6 @@ Security testing & hardening utilities for technical teams and security ops.
 
 <br/>
 
-<sub>Copyright © Thinking Minds 2026. All rights reserved.</sub>
+<sub>Copyright © Thinking Minds SC 2026. All rights reserved.</sub>
 
 </div>
